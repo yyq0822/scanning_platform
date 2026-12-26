@@ -1,0 +1,18 @@
+LIBRARY "netDataAcquisition"
+EXPORTS
+    GetDevStatus      @1
+    Getmovecount      @2
+    GetnetComstatus   @3
+    InitNetNWnd       @4
+    NetBackward       @5
+    NetBackwardn      @6
+    NetForward        @7
+    NetForwardn       @8
+    NetGetStatus      @9
+    NetInitCount      @10
+    NetMoveto         @11
+    NetRevUDPPacket   @12
+    NetSetSpeed       @13
+    NetStop           @14
+    ShowNetNWnd       @15
+    ShowNetsel        @16

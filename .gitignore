@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Visual Studio build outputs & user files
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+*.aps
+*.suo
+*.user
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+
+# Local reverse-skill scratch workspace
+work/
